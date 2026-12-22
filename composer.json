@@ -1,6 +1,15 @@
 {
     "name": "thyago.pacher/pix-link",
-    "description": "Gerador de qrcode PIX-LINK.",
+    "description": "QR Code Pix em PHP: gera payload EMV/FEBRABAN (Pix copia e cola) e imagem do QR Code pronta para a web, sem conta bancária nem gateway",
+    "keywords": [
+        "pix",
+        "qrcode",
+        "pix-copia-e-cola",
+        "br-code",
+        "emv",
+        "febraban",
+        "pagamento"
+    ],
     "type": "library",
     "license": "MIT",
     "authors": [
